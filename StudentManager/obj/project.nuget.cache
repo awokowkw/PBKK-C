@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "ZDB/lwUeXi0=",
+  "dgSpecHash": "MQJD+srp4Ow=",
   "success": true,
-  "projectFilePath": "C:\\Users\\LENOVO\\Documents\\Pemrograman Berbasis Kerangka Kerja 2026\\StudentManager\\StudentManager.csproj",
+  "projectFilePath": "C:\\Users\\LENOVO\\Documents\\PBKK-C\\StudentManager\\StudentManager.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\LENOVO\\.nuget\\packages\\microsoft.bcl.cryptography\\9.0.18\\microsoft.bcl.cryptography.9.0.18.nupkg.sha512",
     "C:\\Users\\LENOVO\\.nuget\\packages\\microsoft.data.sqlclient\\7.1.1\\microsoft.data.sqlclient.7.1.1.nupkg.sha512",

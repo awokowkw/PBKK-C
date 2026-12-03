@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\LENOVO\\Documents\\Pemrograman Berbasis Kerangka Kerja 2026\\StudentRegistrationApp\\StudentRegistrationApp.csproj": {}
+    "C:\\Users\\LENOVO\\Documents\\PBKK-C\\StudentRegistrationApp\\StudentRegistrationApp.csproj": {}
   },
   "projects": {
-    "C:\\Users\\LENOVO\\Documents\\Pemrograman Berbasis Kerangka Kerja 2026\\StudentRegistrationApp\\StudentRegistrationApp.csproj": {
+    "C:\\Users\\LENOVO\\Documents\\PBKK-C\\StudentRegistrationApp\\StudentRegistrationApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\LENOVO\\Documents\\Pemrograman Berbasis Kerangka Kerja 2026\\StudentRegistrationApp\\StudentRegistrationApp.csproj",
+        "projectUniqueName": "C:\\Users\\LENOVO\\Documents\\PBKK-C\\StudentRegistrationApp\\StudentRegistrationApp.csproj",
         "projectName": "StudentRegistrationApp",
-        "projectPath": "C:\\Users\\LENOVO\\Documents\\Pemrograman Berbasis Kerangka Kerja 2026\\StudentRegistrationApp\\StudentRegistrationApp.csproj",
+        "projectPath": "C:\\Users\\LENOVO\\Documents\\PBKK-C\\StudentRegistrationApp\\StudentRegistrationApp.csproj",
         "packagesPath": "C:\\Users\\LENOVO\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\LENOVO\\Documents\\Pemrograman Berbasis Kerangka Kerja 2026\\StudentRegistrationApp\\obj\\",
+        "outputPath": "C:\\Users\\LENOVO\\Documents\\PBKK-C\\StudentRegistrationApp\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\LENOVO\\AppData\\Roaming\\NuGet\\NuGet.Config",
